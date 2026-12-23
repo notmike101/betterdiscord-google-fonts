@@ -7,6 +7,8 @@ assignees: notmike101
 
 ---
 
+Notice: This repository is no longer maintained and abandoned with no confirmation that it currently works. If you create an issue, it may not be addressed or be closed without explanation.
+
 **Is your feature request related to a problem? Please describe.**
 A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
 
