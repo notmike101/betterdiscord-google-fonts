@@ -7,7 +7,7 @@ assignees: notmike101
 
 ---
 
-Notice: If you do not use this template for your issue, it will remain unanswered and be closed.
+Notice: This repository is no longer maintained and abandoned with no confirmation that it currently works. If you create an issue, it may not be addressed or be closed without explanation.
 
 ----
 
